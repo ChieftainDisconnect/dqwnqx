@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==2.2.3
+polars==2.0.0
+pyarrow==26.0.0
+requests==2.34.2
+scipy==1.18.1
